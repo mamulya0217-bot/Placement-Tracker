@@ -92,3 +92,9 @@ The objective of Placement Tracker is to help students manage their placement pr
 ## 👩‍💻 Developed As
 
 An academic and practical project focused on student placement preparation and progress management.
+
+## 🌐 Live Demo
+
+Try the application here:
+
+[Placement Tracker – Live App](https://placement-tracker-hgvddnttg9lepeql9ujgqq.streamlit.app/)
